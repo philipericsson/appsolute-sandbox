@@ -29,5 +29,4 @@ npm run build
 ```
 
 ### participation centralised workflow
-
-### participation feature branch workflow
+### participation feature-branch workflow
