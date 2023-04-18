@@ -1,3 +1,7 @@
+# Participation Edits
+
+Reimbursement branch
+
 # INFO4340 Sandbox
 
 This template should help get you started developing with Vue 3 in Vite.
@@ -30,3 +34,5 @@ npm run build
 
 
 ### participation centralised workflow
+
+### participation - create schedule branch
