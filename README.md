@@ -29,3 +29,5 @@ npm run build
 ```
 
 ### participation centralised workflow
+
+### participation - create schedule branch
