@@ -2,6 +2,8 @@
 
 Reimbursement branch
 
+In-class participation studio April 20th, 2023.
+
 # INFO4340 Sandbox
 
 This template should help get you started developing with Vue 3 in Vite.
